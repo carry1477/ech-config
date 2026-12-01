@@ -28,7 +28,7 @@ proxies:
         Host: www.euuc.cc.cd
     ech-opts:
       enable: true
-      config: "AEX+DQBByQAgACBe2ummQYa5l/o8pPUqb2s5yPA6n91fUw55jsf8zt/XegAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA"
+      config: "AEX+DQBBDwAgACDLKwOFdiZYlsUXxFoqVOSv89yiftcELwCHnUrpQSRDSwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA"
     skip-cert-verify: false
 
 proxy-groups:
